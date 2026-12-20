@@ -1,0 +1,42 @@
+# Virtual environments
+venv/
+.venv/
+.venv312/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Model files
+*.pkl
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Unnecessary files
+requirements_freeze.txt
